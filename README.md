@@ -1,2 +1,2 @@
 # Matte
-Mattematik
+A repository of my maths notes
