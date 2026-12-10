@@ -1,3 +1,8 @@
+## Gränsvärdets Definition
+$$
+f(x) \text{ har gränsvärdet } A \text{ då } x\to\infty\text{ om de för varje avstånd } \epsilon>0 \text{ finns ett värde } \omega \text{ sådant att } \\
+|f(x)-A|<\epsilon \text{ för alla } x<\omega
+$$
 ## Standardgränsvärden
 ### X upphöjt i en Konstant
 $$x^\alpha \to \left\{
@@ -29,3 +34,7 @@ $$
 \end{array}
 \right.
 $$
+## Räkneregler
+Om $\lim\limits_{x\to\infty}f(x)=A,\lim\limits_{x\to\infty}g(x)=B$
+Så gäller följande
+$\lim\limits_{x\to\infty}(f(x)+g(x))=A+B$
