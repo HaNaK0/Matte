@@ -37,4 +37,6 @@ $$
 ## Räkneregler
 Om $\lim\limits_{x\to\infty}f(x)=A,\lim\limits_{x\to\infty}g(x)=B$
 Så gäller följande
-$\lim\limits_{x\to\infty}(f(x)+g(x))=A+B$
+1. $\lim\limits_{x\to\infty}(f(x)+g(x))=A+B$
+2. $\lim\limits_{x\to\infty}(f(x)*g(x))=A*B$
+3. $\lim\limits_{x\to\infty}(f(x)/g(x))=\frac{A}{B}$ om $B\ne0$
