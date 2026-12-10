@@ -19,5 +19,5 @@ Absolutbeloppet av två tal kan tolkas som avståndet mellan dessa tal alltså $
 ## Begränsade, Jämna och udda funktioner
 Funktionen $f$ har definitionsmägnden $D_f$ då gäller för alla $x\in D_f$
 - F är begränsad om det finns ett $C$ så at $|f(x)|\leq C$
-- $f$ är jämn om $f(-x)=f(x)$
-- $f$ är udda om $f(-x)=-f(x)$
+- $f$ är #jämn om $f(-x)=f(x)$
+- $f$ är #udda om $f(-x)=-f(x)$
